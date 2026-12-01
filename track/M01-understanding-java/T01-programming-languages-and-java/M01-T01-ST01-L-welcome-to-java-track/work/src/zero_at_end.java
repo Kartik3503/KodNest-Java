@@ -35,7 +35,7 @@ public class zero_at_end {
         int num = sca.nextInt();
         int[] nums = new int[num];
         for (int i = 0; i < nums.length; i++) {
-            System.out.println("Enter yiur value for index " + i + ": ");
+            System.out.println("Enter your value for index " + i + ": ");
             nums[i] = sca.nextInt();
         }
         System.out.println(Arrays.toString(moveZeros(nums)));

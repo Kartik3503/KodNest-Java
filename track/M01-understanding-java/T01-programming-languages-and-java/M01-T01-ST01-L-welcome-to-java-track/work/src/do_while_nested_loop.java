@@ -1,3 +1,5 @@
+//program for the nested loop with do while
+
 public class do_while_nested_loop {
     public static void main(String[] args) {
         int i = 1;
