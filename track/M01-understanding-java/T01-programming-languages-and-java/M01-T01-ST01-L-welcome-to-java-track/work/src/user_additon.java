@@ -8,6 +8,6 @@ public class user_additon {
         System.out.println("Enter b : ");
         int b = sc.nextInt();
         int res = a + b;
-        System.out.println("the addition is : " + res);
+        System.out.println("the addition is : " + res);15
     }
 }
